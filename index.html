@@ -397,7 +397,7 @@ details p{margin:0;padding:0 44px 24px 0;color:#687174;font-size:13px;line-heigh
         <h1 data-i18n="heroTitle">A quieter test layer over the game.</h1>
         <p class="hero-lead" data-i18n="heroLead">ViaPro is a display layer for authorized game compatibility and stability testing. It keeps the interface quiet and supports English, 中文 and Русский.</p>
         <div class="hero-meta">
-          <span>v0.6.40</span><i></i>
+          <span>v0.6.41</span><i></i>
           <span data-i18n="metaAndroid">Android 8.0+</span><i></i>
           <span data-i18n="metaRoot">Root required</span><i></i>
           <span data-i18n="metaScope">Authorized testing only</span>
@@ -576,7 +576,7 @@ details p{margin:0;padding:0 44px 24px 0;color:#687174;font-size:13px;line-heigh
         <details><summary data-i18n="faq6Q">Why is English the default?</summary><p data-i18n="faq6A">A first launch starts in English; the picker then offers 中文 and Русский. The choice is remembered.</p></details>
         <details><summary data-i18n="faq7Q">How often can a random package be built?</summary><p data-i18n="faq7A">One clone build per device per day. Both build servers share the same quota; reinstalling or clearing data does not reset it.</p></details>
         <details><summary data-i18n="faq8Q">Why does the game not open right after a HUD update?</summary><p data-i18n="faq8A">ViaPro checks the cloud HUD version before launch. After an update, tap “开启 HUD” again; the game opens only after the local HUD passes the latest-version check.</p></details>
-        <details><summary data-i18n="faq9Q">Where is the web radar?</summary><p data-i18n="faq9A">Home menu, right under the run log, there is a “网页雷达” entry. It opens a floating mini window: drag the title bar to move, drag the bottom-right corner to resize, tap the title bar or “全屏” to go fullscreen, then “缩小” back to the mini window.</p></details>
+        <details><summary data-i18n="faq9Q">Where is the web radar?</summary><p data-i18n="faq9A">Home menu → “网页雷达”. Two choices: open it in the browser, or start a system-level floating window that stays above other apps and games. The overlay can be dragged, resized, expanded to fullscreen and shrunk back; it needs the “Display over other apps” permission once.</p></details>
       </div>
     </div>
   </section>
@@ -589,7 +589,7 @@ details p{margin:0;padding:0 44px 24px 0;color:#687174;font-size:13px;line-heigh
       <div class="foot-sub" data-i18n="footSub">A display layer for game kernel assist safety testing by Xiangshi Studio.</div>
     </div>
     <div class="foot-meta">
-      <span>v0.6.40 · © 2026 Xiangshi Studio</span>
+      <span>v0.6.41 · © 2026 Xiangshi Studio</span>
       <span data-i18n="footNote">Android · root required · English / 中文 / Русский</span>
     </div>
   </div>
@@ -697,7 +697,7 @@ const I18N = {
     faq8Q: "Why does the game not open right after a HUD update?",
     faq8A: "ViaPro checks the cloud HUD version before launch. After an update, tap “开启 HUD” again; the game opens only after the local HUD passes the latest-version check.",
     faq9Q: "Where is the web radar?",
-    faq9A: "Home menu, right under the run log, there is a “网页雷达” entry. It opens a floating mini window; drag to move, drag the corner to resize, tap the title bar to go fullscreen, “缩小” to come back.",
+    faq9A: "Home menu → “网页雷达”. Two choices: browser, or a system-level overlay that stays above other apps and games; it can be dragged, resized, expanded and shrunk, and needs the overlay permission once.",
     footSub: "A display layer for game kernel assist safety testing by Xiangshi Studio.",
     footNote: "Android · root required · English / 中文 / Русский"
   },
@@ -800,7 +800,7 @@ const I18N = {
     faq8Q: "HUD 更新完成后，为什么游戏没有自动打开？",
     faq8A: "ViaPro 启动前会校验云端 HUD 版本。更新完成后请再次点击「开启 HUD」，本地 HUD 通过最新版校验后才会打开和平精英。",
     faq9Q: "网页雷达在哪里打开？",
-    faq9A: "主页菜单「运行记录」下方有「网页雷达」。点击先弹出悬浮小窗，可拖动移动、拖右下角放大缩小；点标题栏或「全屏」进入全屏，全屏里点「缩小」回到小窗。",
+    faq9A: "主页菜单「网页雷达」下有两个选项：浏览器打开，或系统级悬浮窗。悬浮窗浮在所有应用和游戏之上，可拖动、缩放、全屏、缩回，首次需授予「显示在其他应用上层」权限。",
     footSub: "相识工作室出品的游戏内核辅助安全测试显示层。",
     footNote: "Android · 需要 Root · English / 中文 / Русский"
   },
@@ -903,7 +903,7 @@ const I18N = {
     faq8Q: "Почему игра не открывается сразу после обновления HUD?",
     faq8A: "ViaPro проверяет облачную версию HUD перед запуском. После обновления нажмите «开启 HUD» ещё раз; игра откроется только после проверки актуальной версии.",
     faq9Q: "Где открыть веб-радар?",
-    faq9A: "В главном меню под «运行记录» есть пункт «网页雷达»: открывается плавающее мини-окно, его можно двигать и растягивать; касание заголовка разворачивает на весь экран, «缩小» возвращает мини-окно.",
+    faq9A: "В главном меню «网页雷达»: два варианта — браузер или системное плавающее окно поверх всех приложений и игр; его можно двигать, растягивать, разворачивать и сворачивать, нужен доступ «Поверх других приложений».",
     footSub: "Слой отображения для тестирования безопасности игрового ядра от Xiangshi Studio.",
     footNote: "Android · нужен root · English / 中文 / Русский"
   }
