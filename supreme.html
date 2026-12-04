@@ -63,7 +63,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 </div></header>
 
 <div class="wrap hero">
-<div class="kicker">Control Center · v1.3.5</div>
+<div class="kicker">Control Center · v1.3.6</div>
 <h1><span>VI Pro 至尊</span><br>桌面级控制中心</h1>
 <p class="lead">独立新应用，沿用同一套卡密授权、驱动刷入与 HUD 启动链路。左侧玻璃导航栏 + 卡片式工作台，启动程序直接在应用内 pty 终端里跑 HUD，不再依赖外部终端。</p>
 <div class="cta">
@@ -71,7 +71,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 <a class="btn ghost" href="https://gitee.com/ebinjfjfjg/config/raw/master/cloud.json">云端清单</a>
 </div>
 <div class="stats">
-<div class="stat"><b>1.3.5</b><span>版本 · 122</span></div>
+<div class="stat"><b>1.3.6</b><span>版本 · 122</span></div>
 <div class="stat"><b>4</b><span>主页 / 驱动 / 信息 / 设置</span></div>
 <div class="stat"><b>pty</b><span>内置终端启动 HUD</span></div>
 <div class="stat"><b>V2</b><span>卡密在线验证</span></div>
@@ -84,7 +84,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 <div class="grid">
 <div class="card"><h3>卡密授权</h3><p>V2 在线验证、到期时间与本机设备绑定，退出登录立即清空本地凭证。</p><div class="tags"><span class="tag">到期校验</span><span class="tag">设备码</span></div></div>
 <div class="card"><h3>驱动刷入</h3><p>云端校验 SHA-256 后释放到 /data/local/via.sh 并执行，支持重刷与启动诊断。</p><div class="tags"><span class="tag">SHA-256</span><span class="tag">启动诊断</span></div></div>
-<div class="card"><h3>内嵌雷达</h3><p>16 张地图、11097 张瓦片全部打进安装包，按缩放加载；地图切换、80~800 米范围、拖动平移与居中都在应用内完成。</p><div class="tags"><span class="tag">离线地图</span><span class="tag">瓦片渲染</span></div></div>
+<div class="card"><h3>应用内雷达</h3><p>MQTT 直连 broker.emqx.io，输入六位房间码即看实时点位；16 张地图首次进入自动下载并解压，之后离线渲染。</p><div class="tags"><span class="tag">MQTT</span><span class="tag">离线地图</span></div></div>
 <div class="card"><h3>内置终端</h3><p>点启动程序即打开 pty 终端，forkpty + setsid + TIOCSCTTY，环境等同 MT 管理器。</p><div class="tags"><span class="tag">/dev/pts</span><span class="tag">renice -10</span></div></div>
 <div class="card"><h3>账号备份</h3><p>备份与还原和平精英登录令牌，多账号切换不丢登录态。</p><div class="tags"><span class="tag">备份</span><span class="tag">还原</span></div></div>
 <div class="card"><h3>随机包名</h3><p>生成独立图标、名称并迁移数据的克隆包，与原包并存。</p><div class="tags"><span class="tag">克隆</span><span class="tag">迁移</span></div></div>
@@ -115,10 +115,10 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 <section id="download"><div class="wrap">
 <div class="dl">
 <div>
-<h2>VI Pro 至尊 v1.3.5</h2>
-<div class="meta">包名 com.xiangshi.visupreme · 176,029,378 bytes · SHA-256 95fb0c54…13862ad</div>
+<h2>VI Pro 至尊 v1.3.6</h2>
+<div class="meta">包名 com.xiangshi.visupreme · 3,504,314 bytes · SHA-256 82230a7d…6169d1</div>
 </div>
-<div><a class="btn primary" href="https://github.com/hz-xb/via/releases/download/v1.3.5/ViProSupreme-v1.3.5.apk">下载 APK</a></div>
+<div><a class="btn primary" href="https://github.com/hz-xb/via/releases/download/v1.3.6/ViProSupreme-v1.3.6.apk">下载 APK</a></div>
 </div>
 <p class="sub" style="margin-top:18px">与 ViaPro 共存：包名不同，安装后是两个独立图标。云端清单节点 supreme 独立下发版本与哈希。</p>
 </div></section>
