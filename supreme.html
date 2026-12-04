@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>VI Pro 至尊 · 控制中心</title>
+<title>ViaPro · 控制中心</title>
 <style>
 :root{--ink:#0b0e14;--ink2:#111722;--line:rgba(255,255,255,.09);--txt:#e9eef7;--dim:#93a0b4;--blue:#3c7cf0;--ice:#a9c8ff}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -58,20 +58,20 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 </head>
 <body>
 <header><div class="wrap nav">
-<div class="brand"><div class="mark">V</div>VI Pro 至尊</div>
+<div class="brand"><div class="mark">V</div>ViaPro</div>
 <div><a href="#features">能力</a><a href="#ui">界面</a><a href="#download">下载</a><a href="#faq">问答</a></div>
 </div></header>
 
 <div class="wrap hero">
-<div class="kicker">Control Center · v1.3.33</div>
-<h1><span>VI Pro 至尊</span><br>桌面级控制中心</h1>
+<div class="kicker">Control Center · v1.3.34</div>
+<h1><span>ViaPro</span><br>桌面级控制中心</h1>
 <p class="lead">独立新应用，沿用同一套卡密授权、驱动刷入与 HUD 启动链路。左侧玻璃导航栏 + 卡片式工作台，启动程序直接在应用内 pty 终端里跑 HUD，不再依赖外部终端。</p>
 <div class="cta">
 <a class="btn primary" href="#download">下载安装包</a>
 <a class="btn ghost" href="https://gitee.com/ebinjfjfjg/config/raw/master/cloud.json">云端清单</a>
 </div>
 <div class="stats">
-<div class="stat"><b>1.3.33</b><span>版本 · 153</span></div>
+<div class="stat"><b>1.3.34</b><span>版本 · 154</span></div>
 <div class="stat"><b>4</b><span>主页 / 驱动 / 信息 / 设置</span></div>
 <div class="stat"><b>pty</b><span>内置终端启动 HUD</span></div>
 <div class="stat"><b>V2</b><span>卡密在线验证</span></div>
@@ -80,7 +80,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 
 <section id="features"><div class="wrap">
 <h2>能力</h2>
-<p class="sub">逻辑与 ViaPro 同款，界面重做；两个应用互不覆盖，可同时安装。</p>
+<p class="sub">独立内核、独立界面，包名与任何既有应用互不覆盖，可同时安装。</p>
 <div class="grid">
 <div class="card"><h3>卡密授权</h3><p>V2 在线验证、到期时间与本机设备绑定，退出登录立即清空本地凭证。</p><div class="tags"><span class="tag">到期校验</span><span class="tag">设备码</span></div></div>
 <div class="card"><h3>驱动刷入</h3><p>云端校验 SHA-256 后释放到 /data/local/via.sh 并执行，支持重刷与启动诊断。</p><div class="tags"><span class="tag">SHA-256</span><span class="tag">启动诊断</span></div></div>
@@ -114,12 +114,12 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 <section id="download"><div class="wrap">
 <div class="dl">
 <div>
-<h2>VI Pro 至尊 v1.3.33</h2>
-<div class="meta">包名 com.xiangshi.visupreme · 3,924,775 bytes · SHA-256 ae48aee1…ae88f6</div>
+<h2>ViaPro v1.3.34</h2>
+<div class="meta">包名 com.xiangshi.visupreme · 3,924,767 bytes · SHA-256 172da5ff…4c04d</div>
 </div>
-<div><a class="btn primary" href="https://github.com/hz-xb/via/releases/download/v1.3.33/ViProSupreme-v1.3.33.apk">下载 APK</a></div>
+<div><a class="btn primary" href="https://github.com/hz-xb/via/releases/download/v1.3.34/ViProSupreme-v1.3.34.apk">下载 APK</a></div>
 </div>
-<p class="sub" style="margin-top:18px">与 ViaPro 共存：包名不同，安装后是两个独立图标。云端清单节点 supreme 独立下发版本与哈希。</p>
+<p class="sub" style="margin-top:18px">独立安装：包名固定，云端清单节点 supreme 独立下发版本与哈希。</p>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -128,11 +128,11 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 <div class="q"><b>和 ViaPro 是同一个应用吗？</b><span>不是。独立包名 com.xiangshi.visupreme，可同时安装；授权、驱动、HUD 启动逻辑同源。</span></div>
 <div class="q"><b>卡密通用吗？</b><span>走同一套 V2 验证服务，卡密与设备绑定规则一致；换设备需先解绑。</span></div>
 <div class="q"><b>启动程序为什么先弹终端？</b><span>HUD 需要控制终端才能跑满帧率。终端即 pty 会话，可直接看输出、发按键、停止进程。</span></div>
-<div class="q"><b>1.3.33 改了什么？</b><span>启用新的 K 图标；驱动页启动提示改为「ViaPro始终保持初心 / 虚心接受个用户指教」。</span></div>
+<div class="q"><b>1.3.34 改了什么？</b><span>修复随机包名克隆后公告、驱动、HUD、卡密全部网络异常：运行密钥改为固定官方包名派生；项目正式更名为 ViaPro。</span></div>
 <div class="q"><b>需要 root 吗？</b><span>驱动刷入与 HUD 启动需要 root；授权与界面浏览不需要。</span></div>
 </div>
 </div></section>
 
-<footer><div class="wrap">VI Pro 至尊 · 仅供内部技术测试与研究交流，严禁商业用途。© 2026</div></footer>
+<footer><div class="wrap">ViaPro · 仅供内部技术测试与研究交流，严禁商业用途。© 2026</div></footer>
 </body>
 </html>
