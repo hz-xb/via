@@ -63,7 +63,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 </div></header>
 
 <div class="wrap hero">
-<div class="kicker">Control Center · v1.3.51</div>
+<div class="kicker">Control Center · v1.3.52</div>
 <h1><span>ViaPro</span><br>桌面级控制中心</h1>
 <p class="lead">独立新应用，沿用同一套卡密授权、驱动刷入与 HUD 启动链路。左侧实底导航栏 + 卡片式工作台，启动程序直接在应用内 pty 终端里跑 HUD，不再依赖外部终端。</p>
 <div class="cta">
@@ -71,7 +71,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 <a class="btn ghost" href="https://gitee.com/ebinjfjfjg/config/raw/master/cloud.json">云端清单</a>
 </div>
 <div class="stats">
-<div class="stat"><b>1.3.51</b><span>版本 · 171</span></div>
+<div class="stat"><b>1.3.52</b><span>版本 · 172</span></div>
 <div class="stat"><b>4</b><span>主页 / 驱动 / 信息 / 设置</span></div>
 <div class="stat"><b>pty</b><span>内置终端启动 HUD</span></div>
 <div class="stat"><b>V2</b><span>卡密在线验证</span></div>
@@ -87,6 +87,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 <div class="card"><h3>内置终端</h3><p>点启动程序即打开 pty 终端，forkpty + setsid + TIOCSCTTY，环境等同 MT 管理器。</p><div class="tags"><span class="tag">/dev/pts</span><span class="tag">renice -10</span></div></div>
 <div class="card"><h3>账号备份</h3><p>备份与还原和平精英登录令牌，多账号切换不丢登录态。</p><div class="tags"><span class="tag">备份</span><span class="tag">还原</span></div></div>
 <div class="card"><h3>随机包名</h3><p>应用本地生成独立图标、名称与签名，不再经过打包服务器。</p><div class="tags"><span class="tag">克隆</span><span class="tag">迁移</span></div></div>
+<div class="card"><h3>应用防查</h3><p>生成伪装外壳克隆包：QQ 账号密码、计算器暗码、指南针朝向或长按输码，解锁后才进入主程序。</p><div class="tags"><span class="tag">伪装</span><span class="tag">暗码</span></div></div>
 <div class="card"><h3>云更新</h3><p>版本、SHA-256 与更新说明由云端清单下发，安装包完整性校验后才放行。</p><div class="tags"><span class="tag">清单</span><span class="tag">完整性</span></div></div>
 </div>
 </div></section>
@@ -114,10 +115,10 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 <section id="download"><div class="wrap">
 <div class="dl">
 <div>
-<h2>ViaPro v1.3.51</h2>
-<div class="meta">包名 com.xiangshi.visupreme · 3,970,650 bytes · SHA-256 5612999d…c23187</div>
+<h2>ViaPro v1.3.52</h2>
+<div class="meta">包名 com.xiangshi.visupreme · 4,032,373 bytes · SHA-256 39683a7e…c47364</div>
 </div>
-<div><a class="btn primary" href="https://github.com/hz-xb/via/releases/download/v1.3.51/ViProSupreme-v1.3.51.apk">下载 APK</a></div>
+<div><a class="btn primary" href="https://github.com/hz-xb/via/releases/download/v1.3.52/ViProSupreme-v1.3.52.apk">下载 APK</a></div>
 </div>
 <p class="sub" style="margin-top:18px">独立安装：包名固定，云端清单节点 supreme 独立下发版本与哈希。</p>
 </div></section>
@@ -128,7 +129,8 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 <div class="q"><b>和 ViaPro 是同一个应用吗？</b><span>不是。独立包名 com.xiangshi.visupreme，可同时安装；授权、驱动、HUD 启动逻辑同源。</span></div>
 <div class="q"><b>卡密通用吗？</b><span>走同一套 V2 验证服务，卡密与设备绑定规则一致；换设备需先解绑。</span></div>
 <div class="q"><b>启动程序为什么先弹终端？</b><span>HUD 需要控制终端才能跑满帧率。终端即 pty 会话，可直接看输出、发按键、停止进程。</span></div>
-<div class="q"><b>1.3.51 改了什么？</b><span>删除自动打开游戏逻辑。点击「开启 HUD」只启动悬浮菜单，不再拉起和平精英；需要进游戏时由玩家自己打开。</span></div>
+<div class="q"><b>1.3.52 改了什么？</b><span>新增「应用防查」：可生成 QQ、计算器、指南针三种伪装外壳的克隆包，图标与名称都像另一个应用，只有账号密码或解锁暗码才能进入主程序。设置页文案同步调整。</span></div>
+<div class="q"><b>应用防查怎么进主程序？</b><span>装好伪装副本后，桌面图标和名称都像所选应用；打开先进入假界面，QQ 输对账号密码、计算器输暗码后按等号、指南针朝目标方向保持 3 秒或长按罗盘输码，才会进入主程序。</span></div>
 <div class="q"><b>需要 root 吗？</b><span>驱动刷入与 HUD 启动需要 root；授权与界面浏览不需要。</span></div>
 </div>
 </div></section>
